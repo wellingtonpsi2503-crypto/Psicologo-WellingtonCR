@@ -38,7 +38,7 @@ export const siteConfig = {
 
   professional: {
     name: 'Francisco Wellington CR',
-    crp: import.meta.env.VITE_CRP_NUMBER || '17/XXXX',
+    crp: import.meta.env.VITE_CRP_NUMBER || '17/9701',
     specialties: ['Logoterapia', 'Clínica Existencial'],
   },
 
