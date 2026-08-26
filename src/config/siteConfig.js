@@ -1,7 +1,7 @@
 export const siteConfig = {
   whatsapp:
     import.meta.env.VITE_WHATSAPP_URL ||
-    'https://wa.me/5584998299944?text=Ol%C3%A1!%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20psicol%C3%B3gico.',
+    'https://wa.me/5584998299944?text=Ol%C3%A1!%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20psicol%C3%B3gico',
 
   instagram:
     import.meta.env.VITE_INSTAGRAM_URL ||
@@ -142,7 +142,7 @@ export const contentData = {
   privacyPrinciples: [
     {
       title: 'Privacidade e confidencialidade',
-      text: 'A WCR Psicologia valoriza a privacidade, a proteção de dados pessoais e a confidencialidade das informações compartilhadas no contexto profissional, observando os deveres éticos aplicáveis ao exercício da Psicologia.',
+      text: 'Francisco Wellington CR valoriza a privacidade, a proteção de dados pessoais e a confidencialidade das informações compartilhadas no contexto profissional, observando os deveres éticos aplicáveis ao exercício da Psicologia.',
     },
     {
       title: 'Uso necessário dos dados',
@@ -157,11 +157,11 @@ export const contentData = {
   privacySections: [
     {
       title: '1. Sobre esta Política de Privacidade',
-      text: 'Esta Política de Privacidade explica como dados pessoais podem ser tratados durante a utilização do site da WCR Psicologia, de seus canais de contato e de sua agenda online. O objetivo é apresentar, de forma clara, quais informações podem ser coletadas, para quais finalidades são utilizadas e quais direitos podem ser exercidos pelos titulares.',
+      text: 'Esta Política de Privacidade explica como dados pessoais podem ser tratados durante a utilização deste site, de seus canais de contato e de sua agenda online. O objetivo é apresentar, de forma clara, quais informações podem ser coletadas, para quais finalidades são utilizadas e quais direitos podem ser exercidos pelos titulares.',
     },
     {
       title: '2. Responsável pelo tratamento',
-      text: 'O responsável pelas decisões relacionadas ao tratamento de dados pessoais realizado no contexto deste site e dos serviços de contato e agendamento é Francisco Wellington CR, profissional de Psicologia inscrito no CRP sob o nº 17/9701. A WCR Psicologia é a marca utilizada para apresentação dos serviços profissionais. Para assuntos relacionados à privacidade e proteção de dados, o titular poderá utilizar os canais de contato disponibilizados neste site.',
+      text: 'O responsável pelas decisões relacionadas ao tratamento de dados pessoais realizado no contexto deste site e dos serviços de contato e agendamento é Francisco Wellington CR, profissional de Psicologia inscrito no CRP sob o nº 17/9701. Para assuntos relacionados à privacidade e proteção de dados, o titular poderá utilizar os canais de contato disponibilizados neste site.',
     },
     {
       title: '3. Quais dados podem ser tratados',
@@ -217,7 +217,7 @@ export const contentData = {
     },
     {
       title: '16. Contato',
-      text: 'Para dúvidas, solicitações ou informações relacionadas à privacidade, proteção de dados e tratamento das informações pessoais, utilize o canal oficial de contato disponibilizado no site da WCR Psicologia.',
+      text: 'Para dúvidas, solicitações ou informações relacionadas à privacidade, proteção de dados e tratamento das informações pessoais, utilize o canal oficial de contato disponibilizado neste site.',
     },
   ],
 
