@@ -1,12 +1,19 @@
 export const siteConfig = {
-  whatsapp: import.meta.env.VITE_WHATSAPP_URL || 'https://wa.me/5588998476022?text=*Ol%C3%A1!%20%5E_%5E*%0A*Bem-vindo(a)%20ao%20meu%20WhatsApp!*%0A%0ASou%20psic%C3%B3logo%20com%20%C3%AAnfase%20em%20Logoterapia%2C%20e%20meu%20trabalho%20%C3%A9%20ajudar%20as%20pessoas%20a%20encontrarem%20mais%20sentido%2C%20prop%C3%B3sito%20e%20dire%C3%A7%C3%A3o%20na%20vida%2C%20_especialmente%20nos%20momentos%20de%20dificuldade%20e%20sofrimento._%0A%0AFico%20muito%20feliz%20que%20voc%C3%AA%20tenha%20chegado%20at%C3%A9%20aqui.%0A%0APode%20me%20contar%20o%20que%20te%20trouxe%20ou%20no%20que%20gostaria%20de%20trabalhar.%20Estou%20%C3%A0%20disposi%C3%A7%C3%A3o%20para%20conversarmos%20e%20agendarmos%20uma%20sess%C3%A3o%20(online%20ou%20presencial).%0AQual%20%C3%A9%20o%20seu%20nome%3F%0A%0AAguardo%20seu%20retorno%20com%20carinho.%0A%0A*Um%20abra%C3%A7o%2C*%0A*Wellington%20CR*',
-  instagram: import.meta.env.VITE_INSTAGRAM_URL || 'https://www.instagram.com/wellingtoncr_psi',
+  whatsapp:
+    import.meta.env.VITE_WHATSAPP_URL ||
+    'https://wa.me/5584998299944?text=Ol%C3%A1!%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20psicol%C3%B3gico.',
+
+  instagram:
+    import.meta.env.VITE_INSTAGRAM_URL ||
+    'https://www.instagram.com/wellingtoncr_psi',
 
   calendly:
     import.meta.env.VITE_CALENDLY_URL ||
     'https://calendar.app.google/pEgsS1JfXsEUyyAB6',
+
   agendaExternal:
-    import.meta.env.VITE_AGENDA_EXTERNAL_URL || 'https://agenda-online-nu.vercel.app/',
+    import.meta.env.VITE_AGENDA_EXTERNAL_URL ||
+    'https://agenda-online-nu.vercel.app/',
 
   analytics: {
     gaId: import.meta.env.VITE_GA_MEASUREMENT_ID,
@@ -25,13 +32,16 @@ export const siteConfig = {
   },
 
   seo: {
-    title: 'Francisco Wellington CR | Psicólogo - Logoterapia e Clínica Existencial',
+    title:
+      'Francisco Wellington CR | Psicólogo - Logoterapia e Clínica Existencial',
     description:
       'Atendimento psicológico online e presencial orientado pela Logoterapia, voltado à construção de sentido diante dos desafios da existência.',
-    privacyTitle: 'Ética, Sigilo, Privacidade e Proteção de Dados | Francisco Wellington CR',
+    privacyTitle:
+      'Ética, Sigilo, Privacidade e Proteção de Dados | Francisco Wellington CR',
     privacyDescription:
       'Informações sobre sigilo profissional, atendimento on-line, privacidade e proteção de dados no site de Francisco Wellington CR.',
-    approachTitle: 'Abordagem e Pilares | Francisco Wellington CR',
+    approachTitle:
+      'Abordagem e Pilares | Francisco Wellington CR',
     approachDescription:
       'Página dedicada à Logoterapia e à Psicologia Existencial, com apresentação da abordagem, pilares centrais e referências reais para aprofundamento.',
   },
@@ -126,51 +136,83 @@ export const contentData = {
 
   privacyPrinciples: [
     {
-      title: 'Sigilo profissional',
-      text: 'O atendimento é orientado pelo dever ético de confidencialidade no exercício profissional, com proteção da intimidade e do conteúdo compartilhado ao longo do processo terapêutico.',
+      title: 'Privacidade e confidencialidade',
+      text: 'A WCR Psicologia valoriza a privacidade, a proteção de dados pessoais e a confidencialidade das informações compartilhadas no contexto profissional, observando os deveres éticos aplicáveis ao exercício da Psicologia.',
     },
     {
-      title: 'Uso responsável de dados pessoais',
-      text: 'Informações fornecidas em formulários, canais de contato e agendamento devem ser tratadas com finalidade legítima, acesso restrito e cuidado proporcional à natureza do serviço prestado.',
+      title: 'Uso necessário dos dados',
+      text: 'Os dados fornecidos pelos usuários são utilizados de acordo com a finalidade para a qual foram disponibilizados, especialmente para contato, organização de solicitações e agendamento de atendimentos.',
     },
     {
-      title: 'Atendimento mediado por tecnologias digitais',
-      text: 'Nos atendimentos realizados com apoio de tecnologias digitais, a condução do serviço observa critérios éticos, técnicos e de segurança compatíveis com a prática profissional responsável.',
+      title: 'Cuidado com informações sensíveis',
+      text: 'Os canais de contato e o formulário de agendamento não devem ser utilizados para o envio de relatos clínicos detalhados, diagnósticos ou outras informações sensíveis que não sejam necessárias ao primeiro contato ou à organização do atendimento.',
     },
   ],
 
   privacySections: [
     {
-      title: '1. Compromisso ético e profissional',
-      text: 'Esta página apresenta, de forma organizada, os compromissos relacionados à ética profissional, ao sigilo do atendimento, à privacidade das informações e ao tratamento responsável de dados pessoais vinculados ao uso deste site e aos canais de contato clínico.',
+      title: '1. Sobre esta Política de Privacidade',
+      text: 'Esta Política de Privacidade explica como dados pessoais podem ser tratados durante a utilização do site de Wellington CR Psicologia, de seus canais de contato e de sua agenda online. O objetivo é apresentar, de forma clara, quais informações podem ser coletadas, para quais finalidades são utilizadas e quais direitos podem ser exercidos pelos titulares.',
     },
     {
-      title: '2. Informações que podem ser tratadas',
-      text: 'Podem ser tratados dados fornecidos voluntariamente pela pessoa usuária, como nome, telefone, e-mail, mensagens encaminhadas por canais digitais e informações estritamente necessárias à organização inicial do contato ou agendamento.',
+      title: '2. Responsável pelo tratamento',
+      text: 'O responsável pelas decisões relacionadas ao tratamento dos dados pessoais realizados no contexto deste site e dos serviços de contato e agendamento é Francisco Wellington CR, profissional de Psicologia inscrito no CRP sob o nº 17/9701. Para assuntos relacionados à privacidade e proteção de dados, o titular poderá utilizar os canais de contato disponibilizados neste site.',
     },
     {
-      title: '3. Finalidades do tratamento',
-      text: 'As informações são utilizadas, quando necessário, para responder contatos, organizar solicitações de atendimento, realizar comunicações relacionadas à agenda, manter registros profissionais pertinentes e resguardar a continuidade adequada do serviço.',
+      title: '3. Quais dados podem ser tratados',
+      text: 'Na utilização da agenda online, podem ser solicitados nome completo, endereço de e-mail, telefone ou WhatsApp, data e horário escolhidos, modalidade de atendimento (online ou presencial) e uma mensagem inicial opcional. Esses dados são utilizados para organizar e registrar a solicitação de agendamento e para realizar comunicações relacionadas ao atendimento.',
     },
     {
-      title: '4. Sigilo e confidencialidade',
-      text: 'As informações compartilhadas em contexto profissional devem ser tratadas com reserva, confidencialidade e responsabilidade ética. Situações excepcionais são apreciadas apenas nos limites éticos e legais aplicáveis ao exercício profissional.',
+      title: '4. Mensagem inicial e informações sensíveis',
+      text: 'O campo de mensagem inicial da agenda é opcional e deve ser utilizado apenas para observações breves relacionadas ao primeiro contato ou ao agendamento. Recomenda-se não inserir nesse campo diagnósticos, históricos clínicos detalhados, informações sobre medicamentos, relatos de crise ou outras informações pessoais sensíveis. O acompanhamento psicológico e o compartilhamento de informações clínicas devem ocorrer no contexto apropriado do atendimento profissional.',
     },
     {
-      title: '5. Atendimento on-line e recursos digitais',
-      text: 'Quando o serviço envolver tecnologias digitais, busca-se adotar medidas razoáveis de organização, segurança e orientação quanto ao uso dos recursos empregados, preservando a dignidade, a privacidade e a qualidade do atendimento.',
+      title: '5. Finalidades do tratamento',
+      text: 'Os dados pessoais podem ser utilizados para responder solicitações de contato, verificar e organizar disponibilidade de horários, registrar solicitações de agendamento, criar compromissos na agenda profissional, enviar confirmações e comunicações relacionadas ao agendamento e prestar o serviço solicitado pelo titular.',
     },
     {
-      title: '6. Armazenamento, acesso e proteção',
-      text: 'Dados e registros vinculados ao exercício profissional devem ser mantidos com acesso restrito, proteção compatível com sua sensibilidade e organização responsável, evitando exposição indevida, circulação desnecessária ou compartilhamentos incompatíveis com sua finalidade.',
+      title: '6. Agenda online e serviços de terceiros',
+      text: 'A agenda online utiliza serviços tecnológicos de terceiros para consultar disponibilidade, registrar agendamentos e realizar comunicações relacionadas ao atendimento. Os dados necessários ao agendamento podem ser enviados aos serviços utilizados para integração com a agenda profissional e com o Google Calendar. Esses serviços também possuem suas próprias políticas e condições de tratamento de dados.',
     },
     {
-      title: '7. Direitos da pessoa titular dos dados',
-      text: 'A pessoa titular poderá solicitar informações sobre dados pessoais tratados em canais digitais vinculados ao site, observados os limites éticos, legais e técnicos aplicáveis ao exercício profissional e à guarda responsável de registros.',
+      title: '7. WhatsApp e outros canais de contato',
+      text: 'O site disponibiliza acesso ao WhatsApp e a outros canais externos de comunicação. Quando o titular opta por utilizar esses serviços, os dados e mensagens passam a ser tratados também pelas respectivas plataformas, de acordo com suas próprias políticas, termos e práticas de privacidade. O site não controla integralmente o tratamento realizado por essas plataformas.',
     },
     {
-      title: '8. Canal de contato sobre privacidade',
-      text: 'Solicitações relacionadas a privacidade, uso de dados e informações gerais sobre sigilo podem ser encaminhadas pelo canal oficial de contato disponível neste site.',
+      title: '8. Dados de navegação e tecnologias digitais',
+      text: 'O site pode utilizar recursos tecnológicos destinados ao funcionamento, segurança, melhoria da experiência e análise de utilização da página. Quando ferramentas de análise ou medição estiverem habilitadas, informações técnicas e de navegação poderão ser processadas conforme a configuração desses serviços e suas respectivas políticas de privacidade.',
+    },
+    {
+      title: '9. Armazenamento e acesso',
+      text: 'Os dados relacionados a contatos e agendamentos são mantidos pelo período necessário às finalidades para as quais foram coletados, considerando também obrigações legais, regulatórias, profissionais e a necessidade de manutenção de registros. O acesso deve ser restrito às pessoas e serviços que efetivamente necessitem dessas informações para as finalidades correspondentes.',
+    },
+    {
+      title: '10. Segurança',
+      text: 'São adotadas medidas técnicas e organizacionais razoáveis para reduzir riscos de acesso não autorizado, perda, alteração, divulgação ou uso indevido dos dados pessoais. Nenhum sistema conectado à internet pode oferecer garantia absoluta de segurança, mas são buscadas medidas compatíveis com a natureza das informações tratadas.',
+    },
+    {
+      title: '11. Compartilhamento de dados',
+      text: 'Os dados poderão ser tratados ou compartilhados com prestadores e plataformas tecnológicas utilizados para viabilizar o funcionamento do site, da agenda, das comunicações e dos serviços relacionados ao atendimento, sempre de acordo com as finalidades informadas. Também poderão ocorrer tratamentos quando necessários ao cumprimento de obrigação legal ou regulatória ou ao exercício regular de direitos.',
+    },
+    {
+      title: '12. Direitos do titular',
+      text: 'Nos termos da legislação aplicável, o titular pode solicitar informações sobre o tratamento de seus dados, confirmação da existência de tratamento, acesso aos dados, correção de informações incompletas ou inexatas e, quando cabível, anonimização, bloqueio, eliminação ou outras providências previstas na legislação. O exercício de determinados direitos pode estar sujeito às hipóteses legais de conservação de dados e aos deveres profissionais aplicáveis.',
+    },
+    {
+      title: '13. Como exercer seus direitos',
+      text: 'Solicitações relacionadas à privacidade e proteção de dados podem ser encaminhadas pelo canal oficial de contato disponibilizado neste site. Para proteger a privacidade do próprio titular, poderão ser solicitadas informações razoáveis para confirmar sua identidade antes do atendimento da solicitação.',
+    },
+    {
+      title: '14. Sigilo profissional',
+      text: 'As informações compartilhadas no contexto do atendimento psicológico são tratadas de acordo com os deveres éticos e profissionais aplicáveis à Psicologia. O sigilo profissional possui natureza própria e não se confunde integralmente com o tratamento de dados realizado pelo site ou por plataformas tecnológicas utilizadas para contato e agendamento.',
+    },
+    {
+      title: '15. Atualizações desta Política',
+      text: 'Esta Política de Privacidade poderá ser atualizada quando houver alterações relevantes no funcionamento do site, nos serviços utilizados, nas práticas de tratamento de dados ou nas obrigações legais aplicáveis. A versão disponibilizada nesta página será considerada a versão vigente.',
+    },
+    {
+      title: '16. Contato',
+      text: 'Para dúvidas, solicitações ou informações relacionadas à privacidade, proteção de dados e tratamento das informações pessoais, utilize o canal oficial de contato disponibilizado no site de Francisco Wellington CR Psicologia.',
     },
   ],
 
