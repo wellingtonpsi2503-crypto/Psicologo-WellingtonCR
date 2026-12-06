@@ -25,21 +25,21 @@ export function Hero() {
               Psicólogo - Logoterapia e clínica existencial
             </p>
             <p className="copy hero-description hero-description-justified">
-              Olá, me chamo Wellington.             
+              Olá, me chamo Wellington, seja bem-vendo(a) ao meu site!           
               <br />
               <br />
-              Acredito que acompanhar as pessoas na travessia de seus caminhos 
-              vai muito além de guiá-las por uma estrada reta. A vida é feita de 
-              curvas perigosas, adversidades e encruzilhadas que exigem presença, 
+              Aqui é o inicio do meu acompanhamento a você. E eu acredito que acompanhar as pessoas, 
+              vai na além de atravessar os caminhos, e entender que a vida não é uma reta. 
+              Vai além de enfrentar curvas perigosas, adversidades e encruzilhadas que exigem presença, 
               ação e coragem. Por isso, minha escuta é guidada pela presença plena 
-              e pela responsabilidade. 
+              e pela responsabilidade, que faça sentido no que você ja construiu e poderá construir com sentido.
               <br />
-              No atendimento, procuro ir além do sintoma, 
+              No meu atendimento, procuro ir além do sintoma, 
               do diagnostico e do reducionismo, acolhendo o que há de mais essencial 
               no ser humano: sua história, sua subjetividade e sua singularidade.
              <br />
               <br />
-              Atendimento online e presencial para adolescentes e adultos.
+              Estou atendo online e presencialmente para adolescentes e adultos.
             </p>
 
             <div className="hero-actions">
