@@ -29,10 +29,11 @@ export function Hero() {
               <br />
               <br />
               Aqui é o inicio do meu acompanhamento a você. E eu acredito que acompanhar as pessoas, 
-              vai na além de atravessar os caminhos, e entender que a vida não é uma reta. 
+              vai além de atravessar os caminhos e entender que a vida não é uma reta. 
               Vai além de enfrentar curvas perigosas, adversidades e encruzilhadas que exigem presença, 
               ação e coragem. Por isso, minha escuta é guidada pela presença plena 
               e pela responsabilidade, que faça sentido no que você ja construiu e poderá construir com sentido.
+              <br />
               <br />
               No meu atendimento, procuro ir além do sintoma, 
               do diagnostico e do reducionismo, acolhendo o que há de mais essencial 
