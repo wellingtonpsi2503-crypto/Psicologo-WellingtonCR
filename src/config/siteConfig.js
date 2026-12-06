@@ -9,7 +9,7 @@ export const siteConfig = {
 
   calendly:
     import.meta.env.VITE_CALENDLY_URL ||
-    'https://calendar.app.google/pEgsS1JfXsEUyyAB6',
+    'https://calendar.app.google/mpAAqmwsNVWZhHzf6',
 
   agendaExternal:
     import.meta.env.VITE_AGENDA_EXTERNAL_URL ||
