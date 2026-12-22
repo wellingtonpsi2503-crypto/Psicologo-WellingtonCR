@@ -46,8 +46,8 @@ export function AgendaSection() {
 
         <p className="agenda-simple-note">
           Ao clicar no botão abaixo, você escolhe o dia e o horário e registra sua
-          solicitação. Ela fica sujeita à minha confirmação — e o valor, a duração
-          da sessão e a forma de pagamento são combinados com você no primeiro
+          solicitação. Cada sessão dura 50 minutos e fica sujeita à minha confirmação —
+          o valor e a forma de pagamento são combinados com você no primeiro
           contato, antes de qualquer confirmação.
         </p>
 

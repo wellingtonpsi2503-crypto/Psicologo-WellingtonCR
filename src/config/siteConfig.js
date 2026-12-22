@@ -138,7 +138,7 @@ export const contentData = {
     },
     {
       q: 'Qual é o valor e a duração da sessão?',
-      a: 'O valor, a duração e a forma de pagamento são informados e combinados no primeiro contato, antes da confirmação do agendamento. Assim, você decide com todas as informações, sem compromisso.',
+      a: 'Cada sessão dura 50 minutos. O valor e a forma de pagamento são informados e combinados no primeiro contato, antes da confirmação do agendamento. Assim, você decide com todas as informações, sem compromisso.',
     },
     {
       q: 'E se eu precisar remarcar?',
