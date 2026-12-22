@@ -25,42 +25,38 @@ export function Hero() {
               Psicólogo - Logoterapia e clínica existencial
             </p>
             <p className="copy hero-description hero-description-justified">
-              Olá, me chamo Wellington, seja bem-vindo(a) ao meu site!           
+              Olá, me chamo Wellington, seja bem-vindo(a).
               <br />
               <br />
-              Aqui é o início do meu acompanhamento a você. E eu acredito que acompanhar as pessoas
-              vai além de atravessar os caminhos e entender que a vida não é uma reta. 
-              Vai além de enfrentar curvas perigosas, adversidades e encruzilhadas que exigem presença, 
-              ação e coragem. Por isso, minha escuta é guiada pela presença plena 
-              e pela responsabilidade, que faça sentido no que você já construiu e poderá construir com sentido.
+              A vida não é uma reta: ela tem curvas, adversidades e encruzilhadas que
+              exigem presença, ação e coragem. Meu trabalho é acompanhar você nessas
+              curvas, com uma escuta guiada pela presença e pela responsabilidade —
+              para além do sintoma e do diagnóstico, acolhendo sua história, sua
+              subjetividade e sua singularidade.
               <br />
               <br />
-              No meu atendimento, procuro ir além do sintoma, 
-              do diagnóstico e do reducionismo, acolhendo o que há de mais essencial 
-              no ser humano: sua história, sua subjetividade e sua singularidade.
-             <br />
-              <br />
-              Atendo online, no período da noite, adolescentes e adultos.
+              Atendo <strong>online, no período da noite</strong>, adolescentes e adultos,
+              de segunda a sexta às 19h30, 20h30 e 21h30.
             </p>
 
             <div className="hero-actions">
               <a
-                href={siteConfig.whatsapp}
-                target="_blank"
-                rel="noreferrer"
-                className="btn btn-primary"
-                onClick={handleWhatsAppClick}
-              >
-                Conversar pelo WhatsApp
-              </a>
-              <a
                 href={siteConfig.agendaExternal}
                 target="_blank"
                 rel="noreferrer"
-                className="btn btn-secondary"
+                className="btn btn-primary"
                 onClick={handleAgendaClick}
               >
-                Ver agenda online
+                Agendar uma sessão
+              </a>
+              <a
+                href={siteConfig.whatsapp}
+                target="_blank"
+                rel="noreferrer"
+                className="btn btn-secondary"
+                onClick={handleWhatsAppClick}
+              >
+                Conversar pelo WhatsApp
               </a>
             </div>
           </div>

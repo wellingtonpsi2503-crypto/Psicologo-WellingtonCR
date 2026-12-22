@@ -4,6 +4,7 @@ import { BackgroundEffects } from './components/BackgroundEffects';
 import { Hero } from './components/Hero';
 import { LogoInterval } from './components/LogoInterval';
 import { AboutSection } from './components/AboutSection';
+import { ForWhomSection } from './components/ForWhomSection';
 import { ApproachHighlightSection } from './components/ApproachHighlightSection';
 import { PillarsSection } from './components/PillarsSection';
 import { StructureSection } from './components/StructureSection';
@@ -56,18 +57,17 @@ function App() {
         <Header />
         <main className="home-shell">
           <Hero />
+          <ForWhomSection />
+          <LogoInterval text="Encontre sentido nas curvas da vida" />
           <AboutSection />
           <LogoInterval />
           <ApproachHighlightSection />
-          <LogoInterval />
           <PillarsSection />
-          <LogoInterval />
+          <LogoInterval text="Presença, responsabilidade e sentido" />
           <StructureSection />
-          <LogoInterval />
           <AgendaSection />
           <LogoInterval />
           <FAQSection />
-          <LogoInterval />
           <ContactSection />
         </main>
         <Footer />

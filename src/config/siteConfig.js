@@ -137,6 +137,14 @@ export const contentData = {
       a: 'Sim. O atendimento é conduzido com compromisso ético, respeito à confidencialidade e responsabilidade clínica em relação ao que é compartilhado.',
     },
     {
+      q: 'Qual é o valor e a duração da sessão?',
+      a: 'O valor, a duração e a forma de pagamento são informados e combinados no primeiro contato, antes da confirmação do agendamento. Assim, você decide com todas as informações, sem compromisso.',
+    },
+    {
+      q: 'E se eu precisar remarcar?',
+      a: 'Imprevistos acontecem. Se precisar remarcar, avise pelo WhatsApp com a maior antecedência possível e a gente encontra um novo horário dentro da agenda.',
+    },
+    {
       q: 'Como faço para agendar um horário?',
       a: 'Você pode iniciar pelo WhatsApp ou acessar diretamente a agenda online para visualizar horários disponíveis e dar início ao atendimento.',
     },

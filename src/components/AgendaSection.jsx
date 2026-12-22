@@ -45,7 +45,10 @@ export function AgendaSection() {
         </div>
 
         <p className="agenda-simple-note">
-          Ao clicar no botão abaixo, você será direcionado para a página de agendamento.
+          Ao clicar no botão abaixo, você escolhe o dia e o horário e registra sua
+          solicitação. Ela fica sujeita à minha confirmação — e o valor, a duração
+          da sessão e a forma de pagamento são combinados com você no primeiro
+          contato, antes de qualquer confirmação.
         </p>
 
         <div className="agenda-simple-actions">
