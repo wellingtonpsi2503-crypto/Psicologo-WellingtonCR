@@ -13,7 +13,7 @@ export const siteConfig = {
 
   agendaExternal:
     import.meta.env.VITE_AGENDA_EXTERNAL_URL ||
-    'https://agenda-online-nu.vercel.app/',
+    'https://agenda.wellingtoncrpsi.site/',
 
   analytics: {
     gaId: import.meta.env.VITE_GA_MEASUREMENT_ID,
