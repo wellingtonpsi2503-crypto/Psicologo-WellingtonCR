@@ -20,6 +20,15 @@ export const siteConfig = {
     plausibleDomain: import.meta.env.VITE_PLAUSIBLE_DOMAIN,
   },
 
+  // Atendimento presencial temporariamente indisponível (sem sala).
+  // Para reativar, ajuste inPersonAvailable e os textos de formato abaixo.
+  attendance: {
+    inPersonAvailable: false,
+    days: 'Segunda a sexta',
+    schedule: '19h30, 20h30 e 21h30',
+    format: 'Online à noite',
+  },
+
   routes: {
     home: '/',
     privacy: '/privacidade',
@@ -36,7 +45,7 @@ export const siteConfig = {
       'Francisco Wellington CR | Psicólogo - Logoterapia e Clínica Existencial',
 
     description:
-      'Atendimento psicológico online e presencial orientado pela Logoterapia, voltado à construção de sentido diante dos desafios da existência.',
+      'Atendimento psicológico online, no período da noite, orientado pela Logoterapia, voltado à construção de sentido diante dos desafios da existência.',
 
     privacyTitle:
       'Ética, Sigilo, Privacidade e Proteção de Dados | Francisco Wellington CR',
@@ -112,12 +121,12 @@ export const contentData = {
       a: 'Não. Ela também favorece autoconhecimento, amadurecimento, reconexão com valores, responsabilidade e construção de sentido ao longo da vida.',
     },
     {
-      q: 'O atendimento pode ser online e presencial?',
-      a: 'Sim. O acompanhamento pode acontecer de forma online ou presencial, conforme a disponibilidade e aquilo que melhor se adequar ao seu contexto.',
+      q: 'O atendimento é online ou presencial?',
+      a: 'No momento, o atendimento é exclusivamente online, no período da noite, de segunda a sexta. As sessões acontecem por videochamada, com sigilo e cuidado técnico.',
     },
     {
       q: 'Para quais públicos é voltado o atendimento?',
-      a: 'O atendimento é direcionado a jovens, adolescentes e adultos, considerando as singularidades de cada fase da vida e de cada percurso existencial.',
+      a: 'O atendimento é direcionado a adolescentes e adultos, considerando as singularidades de cada fase da vida e de cada percurso existencial.',
     },
     {
       q: 'Como a frequência das sessões é definida?',
@@ -134,8 +143,8 @@ export const contentData = {
   ],
 
   faqHighlights: [
-    'Atendimento online e presencial',
-    'Crianças, adolescentes e adultos',
+    'Atendimento online à noite',
+    'Adolescentes e adultos',
     'Organização prática com clareza',
   ],
 
@@ -165,7 +174,7 @@ export const contentData = {
     },
     {
       title: '3. Quais dados podem ser tratados',
-      text: 'Na utilização da agenda online, podem ser solicitados nome completo, endereço de e-mail, telefone ou WhatsApp, data e horário escolhidos, modalidade de atendimento (online ou presencial) e uma mensagem inicial opcional. Esses dados são utilizados para organizar e registrar a solicitação de agendamento e para realizar comunicações relacionadas ao atendimento.',
+      text: 'Na utilização da agenda online, podem ser solicitados nome completo, endereço de e-mail, telefone ou WhatsApp, data e horário escolhidos, modalidade de atendimento (atualmente, online) e uma mensagem inicial opcional. Esses dados são utilizados para organizar e registrar a solicitação de agendamento e para realizar comunicações relacionadas ao atendimento.',
     },
     {
       title: '4. Mensagem inicial e informações sensíveis',

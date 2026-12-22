@@ -31,7 +31,7 @@ export function AboutSection() {
           profundo pela singularidade de cada percurso existencial.
         </p>
         <p className="copy section-copy">
-          Atendo crianças, adolescentes e adultos, tanto de forma presencial quanto online, 
+          Atendo adolescentes e adultos, de forma online, no período da noite, 
           com compromisso ético, sigilo profissional e cuidado técnico em cada etapa do processo 
           terapêutico.
         </p>

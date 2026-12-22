@@ -32,15 +32,15 @@ export function AgendaSection() {
         <div className="availability-inline agenda-availability">
           <div className="availability-inline-card">
             <span className="availability-inline-label">Disponibilidade</span>
-            <strong className="availability-inline-value availability-inline-main">Segunda a sexta</strong>
+            <strong className="availability-inline-value availability-inline-main">{siteConfig.attendance.days}</strong>
           </div>
           <div className="availability-inline-card">
             <span className="availability-inline-label">Horário</span>
-            <strong className="availability-inline-value availability-inline-main">14h às 22h</strong>
+            <strong className="availability-inline-value availability-inline-main">{siteConfig.attendance.schedule}</strong>
           </div>
           <div className="availability-inline-card">
             <span className="availability-inline-label">Formato</span>
-            <strong className="availability-inline-value availability-inline-format">Online e presencial</strong>
+            <strong className="availability-inline-value availability-inline-format">{siteConfig.attendance.format}</strong>
           </div>
         </div>
 
