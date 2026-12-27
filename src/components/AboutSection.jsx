@@ -1,4 +1,5 @@
 import React from 'react';
+import { siteConfig } from '../config/siteConfig';
 import { useRevealOnScroll } from '../hooks/useIntersectionObserver';
 
 export function AboutSection() {
@@ -35,6 +36,12 @@ export function AboutSection() {
           com compromisso ético, sigilo profissional e cuidado técnico em cada etapa do processo 
           terapêutico.
         </p>
+      </div>
+
+      <div className="trust-links">
+        <a href={siteConfig.routes.luzNasSombras} className="btn btn-secondary">
+          Luz nas sombras: meu estudo
+        </a>
       </div>
     </section>
   );

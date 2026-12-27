@@ -14,6 +14,8 @@ import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
 import { PrivacyPage } from './components/PrivacyPage';
 import { ApproachPage } from './components/ApproachPage';
+import { LuzNasSombrasPage } from './components/LuzNasSombrasPage';
+import { siteConfig } from './config/siteConfig';
 import { useAnalytics } from './hooks/useAnalytics';
 import './styles/main.css';
 
@@ -23,14 +25,36 @@ function App() {
 
   useEffect(() => {
     const handleRouteChange = () => {
-      const path = window.location.pathname;
+      const path = window.location.pathname.replace(/\/+$/, '') || '/';
 
-      if (path === '/privacidade') {
-        setCurrentPage('privacy');
-      } else if (path === '/abordagem-e-pilares') {
-        setCurrentPage('approach');
-      } else {
-        setCurrentPage('home');
+      const pageMeta = {
+        '/privacidade': {
+          page: 'privacy',
+          title: siteConfig.seo.privacyTitle,
+          description: siteConfig.seo.privacyDescription,
+        },
+        '/abordagem-e-pilares': {
+          page: 'approach',
+          title: siteConfig.seo.approachTitle,
+          description: siteConfig.seo.approachDescription,
+        },
+        '/luz-nas-sombras': {
+          page: 'luzNasSombras',
+          title: siteConfig.seo.luzNasSombrasTitle,
+          description: siteConfig.seo.luzNasSombrasDescription,
+        },
+      };
+
+      const meta = pageMeta[path];
+      setCurrentPage(meta ? meta.page : 'home');
+      document.title = meta ? meta.title : siteConfig.seo.title;
+
+      const descriptionTag = document.querySelector('meta[name="description"]');
+      if (descriptionTag) {
+        descriptionTag.setAttribute(
+          'content',
+          meta ? meta.description : siteConfig.seo.description,
+        );
       }
 
       trackPageView(path);
@@ -51,6 +75,8 @@ function App() {
     pageContent = <PrivacyPage />;
   } else if (currentPage === 'approach') {
     pageContent = <ApproachPage />;
+  } else if (currentPage === 'luzNasSombras') {
+    pageContent = <LuzNasSombrasPage />;
   } else {
     pageContent = (
       <>

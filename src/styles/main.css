@@ -952,6 +952,18 @@ a {
   margin-right: auto;
 }
 
+.luz-cta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-xl);
+}
+
+.luz-cta-note {
+  margin-top: var(--spacing-lg);
+}
+
 .reveal {
   animation: fadeUp 0.7s ease both;
 }

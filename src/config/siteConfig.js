@@ -33,6 +33,7 @@ export const siteConfig = {
     home: '/',
     privacy: '/privacidade',
     approach: '/abordagem-e-pilares',
+    luzNasSombras: '/luz-nas-sombras',
   },
 
   assets: {
@@ -58,6 +59,12 @@ export const siteConfig = {
 
     approachDescription:
       'Página dedicada à Logoterapia e à Psicologia Existencial, com apresentação da abordagem, pilares centrais e referências reais para aprofundamento.',
+
+    luzNasSombrasTitle:
+      'Luz nas sombras | Francisco Wellington CR',
+
+    luzNasSombrasDescription:
+      'Página sobre o estudo de Francisco Wellington CR a partir do seu TCC: uma luz sobre o tratamento histórico de pessoas consideradas diferentes, com a Logoterapia de Viktor Frankl e o pensamento de Foucault.',
   },
 
   professional: {
