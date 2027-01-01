@@ -36,7 +36,7 @@ export function Hero() {
               <br />
               <br />
               Atendo <strong>online, no período da noite</strong>, adolescentes e adultos,
-              de segunda a sexta às 19h30, 20h30 e 21h30.
+              de segunda a sexta, das 19h às 22h.
             </p>
 
             <div className="hero-actions">

@@ -25,7 +25,7 @@ export const siteConfig = {
   attendance: {
     inPersonAvailable: false,
     days: 'Segunda a sexta',
-    schedule: '19h30, 20h30 e 21h30',
+    schedule: 'das 19h às 22h',
     format: 'Online à noite',
   },
 
